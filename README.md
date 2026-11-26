@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/Gruver87">
+    <img src="https://raw.githubusercontent.com/Gruver87/Gruver87/main/assets/card-dup-skills-eval.png" alt="dup-skills-eval — Deterministic Skill & Honesty Evaluator" width="880" />
+  </a>
+</p>
+
 # DUP Skills Eval
 
 [![ci](https://github.com/Gruver87/dup-skills-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/Gruver87/dup-skills-eval/actions/workflows/ci.yml)
